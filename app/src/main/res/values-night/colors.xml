@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (Material 3 Dark) -->
+    <color name="md_theme_primary">#81C784</color>
+    <color name="md_theme_onPrimary">#00390F</color>
+    <color name="md_theme_primaryContainer">#1B5E20</color>
+    <color name="md_theme_onPrimaryContainer">#C8E6C9</color>
+
+    <!-- Surfaces (Dark Mode) -->
+    <color name="background">#0F110F</color>
+    <color name="surface">#1A1C19</color>
+    <color name="surface_variant">#242924</color>
+
+    <!-- Text (Dark Mode) -->
+    <color name="text_primary">#E2E3DE</color>
+    <color name="text_secondary">#C1C9BF</color>
+    <color name="text_tertiary">#8B9389</color>
+
+    <!-- Premium Accents -->
+    <color name="glass_dark">#991A1C19</color>
+    <color name="divider_dark">#2E332E</color>
+</resources>

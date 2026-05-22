@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors (Material 3 Style) -->
+    <color name="md_theme_primary">#2E7D32</color>
+    <color name="md_theme_onPrimary">#FFFFFF</color>
+    <color name="md_theme_primaryContainer">#C8E6C9</color>
+    <color name="md_theme_onPrimaryContainer">#002107</color>
+    
+    <color name="md_theme_secondary">#52634F</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    
+    <!-- State Colors -->
+    <color name="safe_green">#4CAF50</color>
+    <color name="moderate_yellow">#FFC107</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="critical_red">#E53935</color>
+
+    <!-- Surfaces (Light Mode) -->
+    <color name="background">#F8FAF8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F1F4F1</color>
+
+    <!-- Text (Light Mode) -->
+    <color name="text_primary">#1A1C19</color>
+    <color name="text_secondary">#434943</color>
+    <color name="text_tertiary">#737973</color>
+    
+    <!-- Premium Accents -->
+    <color name="glass_white">#99FFFFFF</color>
+    <color name="divider_light">#E0E4E0</color>
+
+    <!-- Legacy support -->
+    <color name="primary">#2E7D32</color>
+    <color name="primary_light">#66BB6A</color>
+    <color name="risk_low">#4CAF50</color>
+    <color name="risk_medium">#FFC107</color>
+    <color name="risk_high">#FF9800</color>
+    <color name="risk_critical">#E53935</color>
+    <!-- Glassmorphism Colors -->
+    <color name="glass_background">#1AFFFFFF</color>
+    <color name="glass_stroke">#4DFFFFFF</color>
+    <color name="glass_surface">#33FFFFFF</color>
+    <color name="glass_text_primary">#FFFFFF</color>
+    <color name="glass_text_secondary">#E0E0E0</color>
+
+    <color name="risk_warning">#FFB74D</color>
+
+    <!-- Redesign compatibility -->
+    <color name="accent">#FFC107</color>
+    <color name="card_background">@color/surface</color>
+    <color name="text_hint">@color/text_tertiary</color>
+    <color name="background_dark">@color/background</color>
+</resources>

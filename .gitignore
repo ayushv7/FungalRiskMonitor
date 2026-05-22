@@ -1,0 +1,67 @@
+# Gradle files
+.gradle/
+build/
+*.apk
+*.aar
+
+# Local configuration file
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+*.swp
+*~
+
+# Generated files
+bin/
+gen/
+out/
+.externalNativeBuild
+
+# Log files
+*.log
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Environment files
+.env
+.env.local
+*.pem
+*.key
+
+# Compiled files
+*.class
+*.dex
+
+# Lint files
+lint-results*
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
+
+# Google services
+# COMMITING THIS FILE IS NOT RECOMMENDED FOR PUBLIC PROJECTS
+google-services.json
+
+# Build variants
+.cxx/
+
+# Kotlin
+.kotlin/
+
+# IntelliJ
+.idea_modules/
+*.orig
+
+# Firebase
+**/firestore-debug.log
+**/database-debug.log

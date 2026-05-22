@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base Gradient -->
+    <item>
+        <shape>
+            <gradient
+                android:angle="135"
+                android:endColor="#004D40"
+                android:startColor="#1B5E20"
+                android:type="linear" />
+        </shape>
+    </item>
+
+    <!-- Abstract Shapes for Glass Effect -->
+    <item android:top="-100dp" android:left="-100dp">
+        <rotate android:fromDegrees="45">
+            <shape android:shape="oval">
+                <solid android:color="#3366BB6A" />
+                <size android:width="400dp" android:height="400dp" />
+            </shape>
+        </rotate>
+    </item>
+
+    <item android:bottom="-50dp" android:right="-50dp">
+        <shape android:shape="oval">
+            <solid android:color="#22FFC107" />
+            <size android:width="300dp" android:height="300dp" />
+        </shape>
+    </item>
+</layer-list>
